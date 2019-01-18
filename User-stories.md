@@ -2,7 +2,7 @@
 
 Card
  
-As a player, I want to be able to place ships on my board
+As a player, I want to be able to choose where to place ships on my board so that I can plan a strategy
 
 
 Conversation
@@ -16,7 +16,7 @@ Confirmation
 
 Card
 
-As a player, I want to decide which coordinates to attack
+As a player, I want to decide which coordinates to attack so that I can hit the opponent's ships
 
 Conversation
 
@@ -31,7 +31,7 @@ Confirmation
 
 Card 
 
-As a player, I want to know which coordinates my opponent attacks
+As a player, I want to know which coordinates my opponent attacks so that I know whether my ship was hit
 
 Conversation 
 
@@ -46,7 +46,7 @@ Confirmation
 
 Card
 
-As a player, I want to know if I have won or lost the game
+As a player, I want to know if I have won or lost the game so that the game can end
 
 Conversation
 
