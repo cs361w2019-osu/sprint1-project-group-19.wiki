@@ -1,3 +1,11 @@
+At the end of sprint 1, we want to have 4 user stories, be able to place ships on the board, and pick a coordinate and see if the result is a hit or a miss.
+
+
+
+
+
+
+
 Define the meaning of "done" in this page.
 > You need to follow this definition every time you finish a user story.
 
