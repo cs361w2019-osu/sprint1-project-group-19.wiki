@@ -7,6 +7,13 @@ As a player, I want to be able to choose where to place ships on my board so tha
 
 Conversation
 
+To place ship: enter coordinates for start and end points of ship
+
+Check:
+* dsfs
+* dsjfjsd
+
+
 
 Confirmation
 
