@@ -1,11 +1,11 @@
-**User Story 1**
+# User Story 1
 
-Card
+## Card
  
 As a player, I want to be able to choose where to place ships on my board so that I can plan a strategy
 
 
-Conversation
+### Conversation
 
 To place ship: enter coordinates for start and end points of ship
 
