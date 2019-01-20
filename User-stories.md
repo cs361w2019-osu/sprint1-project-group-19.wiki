@@ -43,7 +43,7 @@ This necessitates checking of individual ship data to see if all points on a shi
 
 This user story is done when correct attack statuses are returned after the player or opponent attacks a coordinate. 
 
-Acceptance tests can be done using a test method with various inputs
+Acceptance tests can be done using a test method that runs various attack coordinates on a board with preset ships.
 
 
 
@@ -70,7 +70,12 @@ As a player, I want to know if I have won or lost the game so that the game can 
 
 ## Conversation
 
+Check for SURRENDER attack status from player or AI
 
 ## Confirmation
+
+This user story is done when a SURRENDER condition successfully ends the game and declares the correct winner
+
+Acceptance tests can be done by generating a SURRENDER attack status and seeing if the game ends correctly
 
 
