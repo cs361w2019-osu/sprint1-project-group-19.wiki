@@ -19,6 +19,8 @@ Check, probably in this order:
 
 ## Confirmation
 
+This user story is done when the placeShip method in Board.java successfully detects invalid ship placement and places ships in valid locations on the board. This can be tested using BoardTest.java.
+
 
 
 # User Story 2
