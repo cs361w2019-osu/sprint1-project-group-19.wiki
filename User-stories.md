@@ -37,13 +37,12 @@ As a player, I want to decide which coordinates to attack so that I can hit the 
 
 Check if input is a valid coordinate; if invalid, return INVALID
 
-Check what is at that coordinate on the opponent's board and return a MISS, HIT, SUNK, or SURRENDER
+Check what is at that coordinate on the opponent's board and return a HIT or MISS
 
-This necessitates checking of individual ship data to see if all points on a ship have been hit, or if all ships have been sunk
 
 ## Confirmation
 
-This user story is done when correct attack statuses are returned after the player attacks a coordinate
+This user story is done when the correct attack is returned after the player or opponent attacks a coordinate
 
 Acceptance tests can be done using a test method that runs various attack coordinates on a board with preset ships
 
@@ -53,21 +52,19 @@ Acceptance tests can be done using a test method that runs various attack coordi
 
 ## Card 
 
-As a player, I want to know which coordinates my opponent attacks so that I know whether my ship was hit
+As a player, I want to know if my ships have been sunk or if I surrender so that the game can progress
 
 ## Conversation 
 
-Check if input is a valid coordinate; if invalid, return INVALID
+This section of code is called when a player attacks a coordinate and results in a HIT
 
-Check what is at that coordinate on the player's board and return a MISS, HIT, SUNK, or SURRENDER
-
-This necessitates checking of individual ship data to see if all points on a ship have been hit, or if all ships have been sunk
+This necessitates checking of individual ship data to see if all points on a ship have been hit (to generate SUNK), or if all ships have been sunk (to generate SURRENDER)
 
 ## Confirmation
 
-This user story is done when correct attack statuses are returned after the opponent attacks a coordinate
+This user story is done when correct attack statuses are returned after player or opponent attacks a coordinate
 
-Acceptance tests can be done using a test method that runs various attack coordinates on a board with preset ships
+Acceptance tests can be done using a test method that runs various attack coordinates on a board with preset ships and hit/miss data
 
 
 # User Story 4
