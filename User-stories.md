@@ -15,6 +15,7 @@ Check, probably in this order:
 * if each input is a valid coordinate
 * if the inputs indicate a straight line vertically or horizontally (check if ONLY one element of the coordinates matches)
 * if the distance between coordinates indicates a valid ship length (check against list of available not-yet-placed ships)
+* if the new ship placement overlaps with the placement of another ship
 
 
 
