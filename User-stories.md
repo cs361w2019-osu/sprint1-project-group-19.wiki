@@ -19,7 +19,9 @@ Check, probably in this order:
 
 ## Confirmation
 
-This user story is done when the placeShip method in Board.java successfully detects invalid ship placement and places ships in valid locations on the board. This can be tested using BoardTest.java.
+This user story is done when the placeShip method in Board.java successfully detects invalid ship placement and places ships in valid locations on the board. 
+
+Acceptance tests can be done using BoardTest.java.
 
 
 
@@ -31,7 +33,9 @@ As a player, I want to decide which coordinates to attack so that I can hit the 
 
 ## Conversation
 
+Check if input is a valid coordinate; if invalid, return INVALID
 
+Check what is at that coordinate on the opponent's board and return a MISS, HIT, SUNK, or SURRENDER
 
 ## Confirmation
 
