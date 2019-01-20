@@ -37,8 +37,13 @@ Check if input is a valid coordinate; if invalid, return INVALID
 
 Check what is at that coordinate on the opponent's board and return a MISS, HIT, SUNK, or SURRENDER
 
+This necessitates checking of individual ship data to see if all points on a ship have been hit, or if all ships have been sunk
+
 ## Confirmation
 
+This user story is done when correct attack statuses are returned after the player or opponent attacks a coordinate. 
+
+Acceptance tests can be done using a test method with various inputs
 
 
 
