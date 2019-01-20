@@ -1,4 +1,5 @@
-At the end of sprint 1, we want to have 4 user stories, be able to place ships on the board, and pick a coordinate and see if the result is a hit or a miss.
+At the end of sprint 1, we want to have 4 complete user stories, and successfully run the BoardTest.java to test whether the code can detect an invalid ship placement on the board.
+
 
 
 
