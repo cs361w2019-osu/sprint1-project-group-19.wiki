@@ -17,8 +17,6 @@ Check, probably in this order:
 * if the new ship placement overlaps with the placement of another ship
 
 
-
-
 ## Confirmation
 
 
