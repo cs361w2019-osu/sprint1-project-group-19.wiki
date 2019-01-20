@@ -7,11 +7,15 @@ As a player, I want to be able to choose where to place ships on my board so tha
 
 ## Conversation
 
-To place ship: enter coordinates for start and end points of ship
+To place ship: enter coordinates for start and end points of ship as one input, i.e. "A2 A5" or "D7 B7"
 
-Check:
-* dsfs
-* dsjfjsd
+Clarify this format with an example when prompting user input
+
+Check, probably in this order:
+* if each input is a valid coordinate
+* if the inputs indicate a straight line vertically or horizontally (check if ONLY one element of the coordinates matches)
+* if the distance between coordinates indicates a valid ship length (check against list of available not-yet-placed ships)
+
 
 
 
