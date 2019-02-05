@@ -2,9 +2,9 @@ Add your designs here
 
 Best three designs:
 
-1. Jacob's 1 design: status box is useful for instructing the user; the physical representation of the user's ships is better than just the names because it can show the ship length and whether it has been attacked
+1. Jacob's 1st design: status box is useful for instructing the user; the physical representation of the user's ships is better than just the names because it can show the ship length and whether it has been attacked
 
-2.
+2. Amber's 3rd design: the grids are equal in size and the details will be easier to see; the user's ships will be represented in between the grids using the style from Jacob's design
 
 3.
 
