@@ -6,7 +6,7 @@ Best three designs:
 
 2. Amber's 3rd design: the grids are equal in size and the details will be easier to see; the user's ships will be represented in between the grids using the style from Jacob's design
 
-3.
+3. Jacob's 2nd design: list of user's most recent attacks can help them make an informed decision on where to attack next
 
 
 
