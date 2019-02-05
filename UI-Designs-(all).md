@@ -25,5 +25,5 @@ Jacob Sowanick
 ![](https://cdn.discordapp.com/attachments/542467129669189634/542467189802795020/20190205_134311.jpg)
 
 Winston
-https://lh3.googleusercontent.com/-YiaQ1s6OWMg/XFoeqcLAq8I/AAAAAAAAAAM/tH1uzRNlPjcGO9jyIlwUMXgdHszov_1KQCLcBGAs/s0/IMG_20190205_152829.jpg
+![](https://lh3.googleusercontent.com/-YiaQ1s6OWMg/XFoeqcLAq8I/AAAAAAAAAAM/tH1uzRNlPjcGO9jyIlwUMXgdHszov_1KQCLcBGAs/s0/IMG_20190205_152829.jpg)
 The "HIT", "MISS", and "SUNK" should be replaced with symbols or colors.
