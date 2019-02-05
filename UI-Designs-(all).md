@@ -2,7 +2,7 @@ Add your designs here
 
 Best three designs:
 
-1.
+1. Jacob's 1 design: status box is useful for instructing the user; the physical representation of the user's ships is better than just the names because it can show the ship length and whether it has been attacked
 
 2.
 
