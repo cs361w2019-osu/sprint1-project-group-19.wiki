@@ -1,4 +1,4 @@
-**Learnability: **
+**Learnability:**
 
 Buttons and other interactive objects will be labeled for clarity, allowing the user to easily learn the mechanics of the game. A status will be displayed on the screen, pointing the user to the next step needed to advance the game.
 
@@ -22,3 +22,5 @@ When users make errors, such as invalid ship placement or attack location, the g
 
 
 **Satisfaction:**
+
+The design is pleasing to use because of its efficiency in allowing the user to quickly learn and play the game.
