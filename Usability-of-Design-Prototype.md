@@ -1,1 +1,13 @@
-Analysis here
+Learnability: 
+
+
+Efficiency:
+
+
+Memorability:
+
+
+Errors:
+
+
+Satisfaction:
