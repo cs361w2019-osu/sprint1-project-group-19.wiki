@@ -19,4 +19,4 @@
 
 
 
-**Confirmation** : 
+**Confirmation** : This user story is done when the sonar pulse shows all empty and occupied squares around a selected location, but only after the player has sunk the first enemy ship.
