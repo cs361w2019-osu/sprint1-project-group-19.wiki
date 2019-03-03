@@ -23,10 +23,10 @@
 
 # User Story 3
 
-**Card:**
+**Card:** As a user, I want to be able to move my fleet to avoid enemy attacks so that I can have a better chance of winning the game.
 
 
-**Conversation:**
+**Conversation:** The fleet can only be moved twice, after sinking two enemy ships. The player specifies the direction of the move (N/S/E/W) and each ship moves one square in that direction. If a ship is already at the edge of the board, it will not move. Ships also cannot overlap during the move. The move will not be reflected on the opponent's display.
 
 
-**Confirmation:**
+**Confirmation:** This user story is done when the ships move one square in the specified direction without overlapping or falling off the edge, and the opponent's board does not change.
