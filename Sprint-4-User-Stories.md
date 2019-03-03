@@ -11,13 +11,13 @@
 
 # User Story 2
 
-**Card:**
+**Card:** As a user, I want to be able to use the space laser to hit the opponent's submarine (or other ships) so that I can win the game.
 
 
-**Conversation:**
+**Conversation:** The space laser is able to hit both surface ships and submarines, and can hit both at the same time if a submarine is placed under a ship. It is only available after sinking the first enemy ship and replaces the regular bombs as a weapon.
 
 
-**Confirmation:**
+**Confirmation:** This user story is done when the space laser can hit any ship or submarine within the targeted square and is only available after sinking the first enemy ship.
 
 
 
