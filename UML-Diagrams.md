@@ -21,3 +21,5 @@ Jacob Sowanick
 
 ## Sequence Diagram (after)
 Amber Mao
+
+![](https://cdn.discordapp.com/attachments/390349427602096129/552959527058800651/Untitled.png)
